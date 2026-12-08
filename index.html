@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily LitHunter Uploader</title>
+  <style>
+    :root { --bg: #0b0e14; --card: #131924; --text: #e6edf3; --muted: #8b949e; --accent: #56b6c2; --green: #83c167; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; display: flex; min-height: 100vh; align-items: center; justify-content: center; padding: 24px; }
+    main { max-width: 680px; width: 100%; background: var(--card); border: 1px solid #222b3a; border-radius: 14px; padding: 36px; }
+    .tag { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 { margin: 8px 0 12px; font-size: 28px; }
+    p { color: var(--muted); margin: 0 0 18px; }
+    ul { color: var(--text); padding-left: 20px; margin: 0 0 24px; }
+    li { margin-bottom: 8px; }
+    .links { display: flex; gap: 16px; flex-wrap: wrap; border-top: 1px solid #222b3a; padding-top: 20px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">Personal Automation Tool</div>
+    <h1>Daily LitHunter Uploader</h1>
+    <p>Automated publishing workflow for educational coding and algorithm walkthrough videos on the Daily LitHunter YouTube channel.</p>
+    <ul>
+      <li>Uploads rendered algorithm explainer videos via YouTube Data API v3</li>
+      <li>Attaches custom thumbnails and synchronized English captions</li>
+      <li>Organizes daily problem walkthroughs into topic-based playlists</li>
+    </ul>
+    <div class="links">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="https://github.com/Kasa-Harendra/daily-lithunter-uploader">GitHub Repository</a>
+      <a href="mailto:dailylithunter@gmail.com">Contact: dailylithunter@gmail.com</a>
+    </div>
+  </main>
+</body>
+</html>
